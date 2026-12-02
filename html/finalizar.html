@@ -8,5 +8,89 @@
 </head>
 <body>
     <script src="script.js"></script>
+<main>
+    <h1>Finalizar Pedido</h1>
+
+    <section class="dados-entrega">
+        <h2>1. Dados de Entrega</h2>
+
+        <form>
+            <label for="nome">Nome completo:</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+
+            <label for="endereco">Endereço:</label>
+            <input type="text" id="endereco" name="endereco" placeholder="Rua e número" required>
+        
+            <label for="bairro">Bairro:</label>
+            <input type="text" id="bairro" name="bairro" placeholder="Bairro" required>
+    
+            <label for="cidade">Cidade:</label>
+            <input type="text" id="cidade" name="cidade" placeholder="Cidade" required>
+        
+            <label for="cep">CEP:</label>
+            <input type="text" id="cep" name="cep" placeholder="CEP" required>
+        
+            <label for="complemento">Complemento:</label>
+            <input type="text" id="complemento" name="complemento" placeholder="Complemento" required>
+        
+            <h3>Forma de Entrega</h3>
+
+            <input type="radio" id="entrega" name="entrega" value="entrega" required>
+            <label for="entrega">Entrega</label>
+        
+            <input type="radio" id="retirada" name="entrega" value="retirada" required>
+            <label for="retirada">Retirar na loja</label>
+        
+            <h2>2. Pagamento</h2>
+
+            <input type="radio" id="pix" name="pagamento" value="pix" required>
+            <label for="pix">Pix</label>
+        
+            <input type="radio" id="cartao" name="pagamento" value="cartao" required>
+            <label for="cartao">Cartão de crédito</label>
+        
+            <input type="radio" id="boleto" name="pagamento" value="boleto" required>
+            <label for="boleto">Boleto</label>
+
+            <button type="submit">Finalizar produto</button>
+        </form>
+    </section>
+
+    <section class="resumo-pedido">
+        <h2>Resumo do Pedido</h2>
+
+        <div class="produto">
+            <img src="img/buque_tulipa.jpeg" alt="Buquê de Tulipas" width="100">
+            <h3>Buquê de Tulipas</h3>
+            <p>R$70,00</p>
+         </div>
+
+        <div class="produto">
+            <img src="img/chaveiros.jpg" alt="Trio de Chaveiros" width="100">
+            <h3>Trio de Chaveiros</h3>
+            <p>R$30,00</p>
+        </div>
+
+        <div class="produto">
+            <img src="" alt="Luminária de Flor" width="100">
+            <h3>Luminária de Flor</h3>
+            <p>R$79,90</p>
+        </div>
+
+        <h2>Resumo do pedido</h2>
+        <p>Subtotal:  R$159,90</p>
+        <P>Entrega:  R$15,00</P>
+        <h3>Total: R$174,90</h3>
+    </section>
+
+    <section class="ajuda">
+        <div class="item">
+            <img src="icons/zapverde.png" alt="WhatsApp">
+        </div>
+        <h2>Precisa de ajuda?</h2>
+        <p>Fale conosco pelo WhatsApp</p>
+        <p>(84) 994002-8922</p>
+    </section>
+</main>
 </body>
 </html>
