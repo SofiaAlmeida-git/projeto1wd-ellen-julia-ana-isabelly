@@ -53,3 +53,13 @@ body {
     background-color: #FFFFFF;
     color: #2B2928;
 }
+main {
+    width: 100%;
+}
+.personalizacao{
+    background-color: #dfdf47;
+    padding: 35px 40px;
+}
+h1{
+    background-color: #bd4141;
+}
