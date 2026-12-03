@@ -65,3 +65,41 @@ main {
     color: #839474;
     font-size: 32px;
     margin-bottom: 8px;
+}
+
+.personalizacao p {
+    color: #2B2928;
+    font-size: 16px;
+}
+.escolhas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 45px 25px;
+}
+
+.flores h2,
+.cores h2 {
+    color: #839474;
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+.flores p,
+.cores p {
+    color: #2B2928;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.flores button {
+    background-color: #839474;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 7px;
+    padding: 13px 15px;
+    margin: 5px;
+    cursor: pointer;
+}
+.flores button:nth-child(3n + 2) {
+    background-color: #FFC7C8;
+}
