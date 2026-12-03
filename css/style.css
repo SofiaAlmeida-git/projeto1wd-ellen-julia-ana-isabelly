@@ -48,7 +48,20 @@ h1 {
     height: 30px;
     object-fit: contain;
 }
-body{
-    font-family: Arial, Helvetica, sans-serif;
-    background-color: blue;
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFFFFF;
+    color: #2B2928;
 }
+
+main {
+    width: 100%;
+}
+.personalizacao {
+    background-color: #F6F6EC;
+    padding: 35px 40px;
+}
+.personalizacao h1 {
+    color: #839474;
+    font-size: 32px;
+    margin-bottom: 8px;
