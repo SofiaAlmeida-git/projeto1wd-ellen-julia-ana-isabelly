@@ -48,13 +48,13 @@ h1 {
     height: 30px;
     object-fit: contain;
 }
-body {
+.body {
     font-family: Arial, sans-serif;
     background-color: #FFFFFF;
     color: #2B2928;
 }
 
-main {
+.main {
     width: 100%;
 }
 .personalizacao {
@@ -76,6 +76,14 @@ main {
     grid-template-columns: 1fr 1fr;
     gap: 20px;
     padding: 45px 25px;
+    align-items: start;
+}
+.flores{
+    border: 1px solid #839474;
+    padding: 25px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
 .flores h2,
@@ -99,7 +107,98 @@ main {
     padding: 13px 15px;
     margin: 5px;
     cursor: pointer;
+    width: 30%;
+    min-height: 45px;
 }
-.flores button:nth-child(3n + 2) {
-    background-color: #FFC7C8;
+
+.cores {
+    border: 1px solid #CCCCCC;
+    padding: 20px;
+    box-shadow: 0 2px 4px #DDDDDD;
+}
+
+.cores button {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 2px solid #EEEEEE;
+    margin: 5px 10px;
+    cursor: pointer;
+}
+.quantidade {
+    border: 1px solid #CCCCCC;
+    padding: 15px 20px;
+    box-shadow: 0 2px 4px #DDDDDD;
+    grid-column: 2;
+    grid-row: 2;
+}
+.quantidade h3 {
+    color: #728267;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+.quantidade button {
+    background-color: #FFFFFF;
+    color: #839474;
+    border: 1px solid #CCCCCC;
+    border-radius: 6px;
+    padding: 8px 15px;
+    font-size: 22px;
+    margin: 0 10px;
+    cursor: pointer;
+}
+.quantidade input {
+    width: 100px;
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #CCCCCC;
+    border-radius: 6px;
+}
+.resumo {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    padding: 0 40px 40px;
+}
+.imagem {
+    width: 32%;
+    border: 1px solid #DDDDDD;
+    padding: 12px;
+    box-shadow: 0 2px 4px #DDDDDD;
+}
+.imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.buque {
+    width: 55%;
+    border: 1px solid #DDDDDD;
+    padding: 20px 30px;
+    box-shadow: 0 2px 4px #DDDDDD;
+}
+
+.buque h2 {
+    color: #839474;
+    margin-bottom: 10px;
+}
+
+.buque p {
+    color: #2B2928;
+    margin: 12px 0;
+}
+
+.buque h3 {
+    color: #728267;
+    margin: 20px 0 12px;
+}
+.buque button {
+    background-color: #839474;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 25px;
+    width: 60%;
+    font-size: 16px;
+    cursor: pointer;
 }
