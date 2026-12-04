@@ -10,23 +10,27 @@
     --cinza: #CCCCCC;
     --sombra-1: 0 24px 50px rgba(184, 84, 107, .16);
     --sombra-2: 0 32px 70px rgba(43, 33, 31, .22);
+    --rosa: #ff00bf;
+    --vermelho:#fa0800;
+    --amarelo:#ffd900;
+    --roxo:#8c00ff;
+    --verde: #00ff37;
   }
 
-.cores button.rosa:nth-of-type(1) {
-    background-color: #FF8989;
-    color: var(--branco)
+.cores button:nth-of-type(1) {
+    background-color: var(--rosa);
 }
 
 .cores button:nth-of-type(2) {
-    background-color: #30C45E;
+    background-color: var(--verde);
 }
 
 .cores button:nth-of-type(3) {
-    background-color: #F5B82E;
+    background-color: var(--amarelo);
 }
 
 .cores button:nth-of-type(4) {
-    background-color: #6150E8;
+    background-color: var(--roxo);
 }
 
 .cores button:nth-of-type(5) {
