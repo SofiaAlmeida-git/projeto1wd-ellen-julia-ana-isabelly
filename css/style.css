@@ -85,7 +85,7 @@ body {
     object-fit: contain;
 }
 .body {
-    font-family: Arial, sans-serif;
+    font-family: var(--font-sans);
     background-color: var(--branco);
     color: var(--text);
 }
