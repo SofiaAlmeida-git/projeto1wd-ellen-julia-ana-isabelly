@@ -1,183 +1,187 @@
+:root {
+    --font-serif: "Fraunces", Georgia, serif;
+    --font-sans: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --card: #F6f6ec;
+    --text: #2B2928;
+    --verde-principal: #839474;
+    --verde-secundario: #9db98b;
+    --rosa-principal: #FF8989;
+    --branco: #FFFFFF;
+    --cinza: #CCCCCC;
+    --sombra-1: 0 24px 50px rgba(184, 84, 107, .16);
+    --sombra-2: 0 32px 70px rgba(43, 33, 31, .22);
+  }
+
 .personalizacao {
-    background-color: var(--card);
+    background-color: #F6F6EC;
     padding: 35px 40px;
 }
+
 .personalizacao h1 {
-    color: var(--verde-principal);
+    color: #839474;
     font-size: 32px;
-    margin-bottom: 8px;
+    margin-bottom: 10px;
 }
 
 .personalizacao p {
-    color: var(--text);
+    color: #2B2928;
     font-size: 16px;
 }
+
 .escolhas {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 20px;
-    padding: 45px 25px;
-    align-items: start;
-}
-.flores{
-    border: 1px solid var(--verde-principal);
-    padding: 25px;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
+    padding: 40px;
 }
 
-.flores h2,
-.cores h2 {
-    color: var(--verde-principal);
-    font-size: 24px;
-    margin-bottom: 8px;
+.flores {
+    border: 1px solid #839474;
+    padding: 25px;
+    grid-row: span 2;
+    box-shadow: 0 2px 5px #DDDDDD;
 }
-.flores p,
-.cores p {
-    color: var(--text);
-    font-size: 16px;
+
+.flores h2 {
+    color: #839474;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.flores p {
+    color: #2B2928;
     margin-bottom: 25px;
 }
 
 .flores button {
-    background-color: var(--verde-principal);
-    color: var(--branco);
+    width: 30%;
+    padding: 13px 8px;
+    margin: 1%;
     border: none;
     border-radius: 7px;
-    padding: 13px 15px;
-    margin: 5px;
+    background-color: #839474;
+    color: #FFFFFF;
     cursor: pointer;
-    width: 30%;
-    min-height: 45px;
+}
+
+.flores .rosa {
+    background-color: #FFC7C8;
+    color: var(--branco);
 }
 
 .cores {
-    border: 1px solid var(--cinza);
-    padding: 20px;
-    box-shadow: 0 2px 4px var(--cinza);
+    border: 1px solid #839474;
+    padding: 25px;
+    box-shadow: 0 2px 5px #DDDDDD;
+}
+
+.cores h2 {
+    color: #839474;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.cores p {
+    color: #2B2928;
+    margin-bottom: 20px;
 }
 
 .cores button {
     width: 42px;
     height: 42px;
     border-radius: 50%;
-    border: 2px solid var(--cinza);
+    border: 2px solid #EEEEEE;
     margin: 5px 10px;
     cursor: pointer;
 }
+
 .quantidade {
-    border: 1px solid var(--cinza);
-    padding: 15px 20px;
-    box-shadow: 0 2px 4px var(--cinza);
-    grid-column: 2;
-    grid-row: 2;
+    border: 1px solid #839474;
+    padding: 20px;
+    box-shadow: 0 2px 5px #DDDDDD;
 }
+
 .quantidade h3 {
-    color: var(--text);
-    font-size: 17px;
-    margin-bottom: 10px;
+    color: #728267;
+    margin-bottom: 15px;
 }
+
 .quantidade button {
-    background-color: var(--branco);
-    color: var(--verde-principal);
-    border: 1px solid var(--cinza);
-    border-radius: 6px;
+    background-color: #FFFFFF;
+    color: #839474;
+    border: 1px solid #839474;
+    border-radius: 5px;
     padding: 8px 15px;
-    font-size: 22px;
-    margin: 0 10px;
+    font-size: 20px;
     cursor: pointer;
 }
+
 .quantidade input {
-    width: 100px;
-    padding: 12px;
+    width: 70px;
+    padding: 10px;
     text-align: center;
-    border: 1px solid var(--cinza);
-    border-radius: 6px;
+    border: 1px solid #CCCCCC;
+    border-radius: 5px;
 }
+
 .resumo {
     display: flex;
     justify-content: center;
     align-items: stretch;
+    gap: 20px;
     padding: 0 40px 40px;
 }
+
+
 .imagem {
-    width: 32%;
-    border: 1px solid var(--cinza);
-    padding: 12px;
-    box-shadow: 0 2px 4px var(--cinza);
+    width: 40%;
+    border: 1px solid #839474;
+    padding: 10px;
 }
+
 .imagem img {
     width: 100%;
-    height: 100%;
+    height: 300px;
     object-fit: cover;
 }
+
 .buque {
-    width: 55%;
-    border: 1px solid var(--cinza);
-    padding: 20px 30px;
-    box-shadow: 0 2px 4px var(--cinza);
+    width: 60%;
+    border: 1px solid #839474;
+    padding: 25px;
 }
 
 .buque h2 {
-    color: var(--verde-principal);
-    margin-bottom: 10px;
+    color: #839474;
+    font-size: 24px;
+    margin-bottom: 20px;
 }
 
 .buque p {
-    color: var(--text);
-    margin: 12px 0;
+    color: #2B2928;
+    margin: 15px 0;
 }
 
 .buque h3 {
-    color: var(--text);
-    margin: 20px 0 12px;
+    color: #728267;
+    font-size: 22px;
+    margin: 25px 0;
 }
-.buque button {
-    background-color: var(--verde-principal);
-    color: var(--branco);
+
+.buque h4{
+    color: var(--verde-principal);
+}
+.cont {
+    background-color:var(--verde-principal);
+    color:var(--branco);
     border: none;
-    border-radius: 10px;
-    padding: 12px 25px;
+    border-radius: 8px;
+    padding: 14px 30px;
     width: 60%;
     font-size: 16px;
     cursor: pointer;
 }
-
-.produto {
-    display: flex;
-    justify-content: space-between;
-    gap: 50px;
-    margin-bottom: 30px;
-}
-
-/* Imagem do produto */
-
-.imagem-produto {
-    width: 50%;
-}
-
-.imagem-produto img {
-    width: 100%;
-    height: 410px;
-    object-fit: cover;
-    border-radius: 8px;
-}
-.informacoes-produto {
-    width: 45%;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-}
-
-.informacoes-produto h1 {
-    color: var(--verde-principal);
-    font-size: 28px;
-    margin-bottom: 15px;
-}
-
-.avaliacao {
-    color: var(--text);
-    font-size: 16px;
-    margin-bottom: 25px;
+.icone-check{
+    width: 20px;
+    height: 20px;
 }
