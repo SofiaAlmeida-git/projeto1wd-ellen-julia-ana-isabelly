@@ -33,3 +33,10 @@
     background-color: #FFFFFF;
     border: 2px solid #DDDDDD;
 }
+.produto .imagem-produto img {
+    width: 100%;
+    max-width: 450px;
+    height: 350px;
+    object-fit: cover;
+    padding: 15px;
+}
