@@ -166,6 +166,7 @@ a {
     gap: 60px;
     background-color: var(--branco);
     padding: 40px 20px;
+    margin-right: 50vh;
 }
 
 .beneficio-item {
