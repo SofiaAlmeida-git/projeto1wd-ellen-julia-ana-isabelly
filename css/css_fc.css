@@ -1,0 +1,193 @@
+:root {
+  --font-serif: "Fraunces", Georgia, serif;
+  --font-sans: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --card: #F6f6ec;
+  --text: #2B2928;
+  --verde-principal: #839474;
+  --verde-secundario: #9db98b;
+  --rosa-principal: #FF8989;
+  --branco: #FFFFFF;
+  --cinza: #CCCCCC;
+  --sombra-1: 0 24px 50px rgba(184, 84, 107, .16);
+  --sombra-2: 0 32px 70px rgba(43, 33, 31, .22);
+}
+/* Página de contato */
+.pagina-contato {
+    background-color: var(--card);
+    padding: 35px 7%;
+}
+.pagina-contato h1 {
+    color: var(--rosa-principal);
+    font-family: var(--font-serif);
+    font-size: 60px;
+    margin-bottom: 45px;
+    font-weight: normal;
+}
+.pagina-contato .contato {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.pagina-contato .informacoes {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.pagina-contato .item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.pagina-contato .item img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+.pagina-contato .item div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.pagina-contato .item h2 {
+    color: var(--rosa-principal);
+    font-size: 18px;
+    font-weight: normal;
+    margin: 0;
+}
+.pagina-contato .item p {
+    color: var(--verde-secundario);
+    font-size: 14px;
+    margin: 0;
+}
+.pagina-contato .mapa {
+    position: relative;
+    width: 650px;
+    margin: 0 auto;
+}
+.pagina-contato .mapa img:first-child {
+    width: 600px;
+    height: 350px;
+    display: block;
+}
+.pagina-contato .mapa .icone-localizacao {
+    position: absolute;
+    width: 55px;
+    height: 55px;
+    top: 50%;
+    left: 40%;
+    transform: translate(-50%, -50%);
+}
+.pagina-contato .botao-mapa {
+    display: block;
+    background-color: var(--verde-principal);
+    color: var(--branco);
+    text-decoration: none;
+    text-align: center;
+    padding: 12px;
+    border-radius: 10px;
+    width: 280px;
+    margin: 20px auto;
+    border: none;
+}
+.pagina-contato .botao-mapa:hover {
+    background-color: var(--verde-secundario);
+}
+
+/* Página de Finalizar Pedido */
+.pagina-finalizar {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+.pagina-finalizar h1 {
+    text-align: center;
+    color: var(--rosa-principal);
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+.pagina-finalizar .dados-entrega {
+    background-color: var(--branco);
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+.pagina-finalizar .dados-entrega h2,
+.pagina-finalizar .resumo-pedido h2 {
+    color: var(--verde-principal);
+    margin-bottom: 20px;
+}
+.pagina-finalizar .dados-entrega form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.pagina-finalizar .dados-entrega input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--verde-principal);
+    border-radius: 8px;
+    outline: none;
+    box-sizing: border-box;
+}
+.pagina-finalizar .dados-entrega input[type="radio"] {
+    accent-color: var(--verde-principal);
+    margin-right: 5px;
+}
+.pagina-finalizar .dados-entrega h3 {
+    color: var(--verde-secundario);
+    margin-top: 20px;
+}
+.pagina-finalizar .dados-entrega button {
+    background-color: var(--verde-principal);
+    color: var(--branco);
+    border: none;
+    padding: 13px;
+    border-radius: 8px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+.pagina-finalizar .dados-entrega button:hover {
+    background-color: #728267;
+}
+.pagina-finalizar .resumo-pedido {
+    background-color: var(--branco);
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+.pagina-finalizar .produto {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--card);
+}
+.pagina-finalizar .produto img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.pagina-finalizar .produto h3 {
+    color: var(--verde-secundario);
+    font-size: 17px;
+}
+.pagina-finalizar .produto p {
+    color: var(--text);
+}
+.pagina-finalizar .ajuda {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: var(--branco);
+    padding: 20px;
+    border-radius: 15px;
+}
+.pagina-finalizar .ajuda img {
+    width: 45px;
+    height: 45px;
+}
