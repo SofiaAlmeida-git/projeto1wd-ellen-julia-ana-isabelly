@@ -6,11 +6,11 @@
     <meta name="description" content="Buquês e flores artesanais feitos à mão com hastes de chenile. Tulipas, peônias, girassóis, rosas eternas e muito mais.">
     <meta name="color-scheme" content="light dark">
     <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/css_bia.css">
     <title>Florentia Flowers</title>
 </head>
 
 <body>
-    <script src="../js/script.js"></script>
 
     <header>
         <a class="logo" href="index.html"><h1>FLORENTIA</h1></a>
@@ -38,26 +38,26 @@
     
     <main>
 
-        <h2>Seu Carrinho</h2>
+        <h2 id="titulo_carrinho">Seu Carrinho</h2>
 
         <section>
-
-            <article>
-
+            <div id="quadrado">
+            <article class="retangulo">
+                
                 <img src="img/buque_tulipa.jpeg" alt="Buquê de Tulipas"  width="170px" height="150px">
 
-                <div>
+                 <div>
                     <h3>Buquê de Tulipas</h3>
                     <p>Cor: Vermelho | Quantidade: 1</p>
-                </div>
- 
-                <p>R$ 70,00</p>
+                    </div>
+                    <p>R$ 70,00</p>
+                 
 
                 <button type="button">Excluir</button>
 
             </article>
 
-            <article>
+            <article class="retangulo">
 
                 <img src="img/chaveiros.jpg" alt="Trio de Chaveiros" width="170" height="150">
 
@@ -72,7 +72,7 @@
 
             </article>
 
-            <article>
+            <article class="retangulo">
 
                 <img src="img/Vaso_copodleite.jpeg" alt="Luminária de Flor" width="170px" height="150px">
 
@@ -86,17 +86,18 @@
                 <button type="button">Excluir</button>
 
             </article>
+            </div>
 
         </section>
 
-        <section>
+        <section id="quadrado">
 
-            <h3>Resumo do pedido</h3>
+            <h3 class="pink">Resumo do pedido</h3>
 
             <div>
                 <p>Subtotal: R$ 179,90</p>
                 <p>Entrega: R$ 15,00</p>
-                <p>Total: R$ 194,90</p>
+                <p class="pink"><strong>Total:R$ 194,90</strong></p>
             </div>
 
         </section>
@@ -133,6 +134,7 @@
         </div>
 
     </footer>
+    <script src="../js/script.js"></script>
 
 </body>
 </html>

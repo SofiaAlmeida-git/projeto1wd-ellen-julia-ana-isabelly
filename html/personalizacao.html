@@ -8,9 +8,33 @@
     <link rel="stylesheet" href="../css/style.css">
     <title>Florentia Flowers</title>
     <link rel="stylesheet" href="../css/especificos.css">
+    <link rel="stylesheet" href="../css/css_pp.css">
 </head>
 <body>
     <script src="../js/script.js"></script>
+    <header>
+        <a class="logo" href="index.html"><h1>FLORENTIA</h1></a>
+        <nav>
+            <ul class="menu">
+                <li class="ativo"><a href="index.html">Início</a></li>
+                <li><a href="catalogo.html">Produtos</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="contato.html">Contatos</a></li>
+            </ul>
+        </nav>
+
+        <div class="icones">
+            <ul>
+                <li><img src="icons/lupa.svg" alt="Pesquisar"></li>
+                <li><a href="perfil.html">
+                    <img src="icons/pessoa.png" alt="Perfil">
+                </a></li>
+                <li><a href="carrinho.html">
+                    <img src="icons/carrinho.png" alt="Carrinho">
+                </a></li>
+            </ul>
+        </div>
+    </header>
     <main>
         <section class="personalizacao">
             <h1>Personalize seu Buquê</h1>
@@ -23,26 +47,26 @@
             <h2>Escolha as flores:</h2>
             <p>Escolha as flores para montar seu buquê.</p>
             <button>Rosa</button>
-            <button>Tulipa</button>
+            <button class="rosa">Tulipa</button>
             <button>Girassol</button>
             <button>Papoula</button>
-            <button>Hibisco</button>
+            <button class="rosa">Hibisco</button>
             <button>Lírio</button>
             <button>Margarida</button>
-            <button>Lavanda</button>
+            <button class="rosa">Lavanda</button>
             <button>Outras</button>
         </div>
 
         <div class="cores">
 
-            <h2>Escolha as flores:</h2>
+            <h2>Escolha as cores:</h2>
             <p>Escolha as cores que combinam com seu estilo:</p>
 
-            <button>Rosa</button>
-            <button>Verde</button>
-            <button>Amarelo</button>
-            <button>Roxo</button>
-            <button>Branco</button>
+            <button></button>
+            <button></button>
+            <button></button>
+            <button></button>
+            <button></button>
         </div>
 
         <div class="quantidade">
@@ -58,27 +82,27 @@
         <section class="resumo">
 
             <div class="imagem">
-                <img src="img/personalizacao.jpeg" alt="Papéis coloridos para buquês">
+                <img src="img/personalizacao.jpeg" alt="Papéis coloridos para buquês" width="300px" height="300">
             </div>
             <div class="buque">
                 <h3>Seu buquê</h3>
 
                 <p>
-                    <img src="icons/chek2.svg" alt="OK">
+                    <img src="icons/chek2.svg" alt="OK" class="icone-check">
                     Flores selecionadas
                 </p>
                 <p> 
-                    <img src="icons/chek2.svg" alt="OK">
+                    <img src="icons/chek2.svg" alt="OK" class="icone-check">
                     Cores escolhidas
                 </p>               
                 <p> 
-                    <img src="icons/chek2.svg" alt="OK">
+                    <img src="icons/chek2.svg" alt="OK" class="icone-check">
                     Embalagem especial
                 </p>
 
                 <h4>R$ 0,00</h4>
 
-                <button>Continuar</button>
+                <button class="cont">Continuar</button>
             </div>
 
         </section>
