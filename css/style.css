@@ -21,6 +21,7 @@
     box-sizing: border-box;
 }
 
+
 header {
     background-color: var(--verde-principal);
     color: var(--branco);
