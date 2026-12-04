@@ -38,21 +38,49 @@ td {
 
 /*Carrinho*/
 
+main {
+    margin: 50px;
+}
+
 #titulo_carrinho {
     color: var(--rosa-principal);
 }
 
 .retangulo {
-    border: 1px solid;
+    padding: 15px;
+    border: 1px groove var(--cinza);
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 10px 40px;
     flex-wrap: nowrap;
+    border-radius: 10px;
+    gap: 20px;
 }
 #quadrado {
-    border: 1px solid;
+    border: 1px groove var(--cinza);
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    
 }
 .pink {
     color: var(--rosa-principal);
+}
+.div3 {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+}
+
+#botao_finalizar {
+    border: 1px groove var(--cinza);
+    background-color: var(--branco);
+    color: var(--cinza);
+}
+
+#botao_comprar {
+    border: 1px groove var(--cinza);
 }

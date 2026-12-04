@@ -1,7 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Birthstone&family=Bowlby+One+SC&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Birthstone&family=Bowlby+One+SC&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Manrope:wght@200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 
-
 :root {
     --font-serif: "Fraunces", Georgia, serif;
     --font-sans: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -19,18 +18,19 @@
   }
 
 .personalizacao {
-    background-color: var(--card);
+    background-color: #F6F6EC;
     padding: 35px 40px;
 }
 
 .personalizacao h1 {
-    color: var(--verde-principal);
+    color: #839474;
     font-size: 32px;
     margin-bottom: 10px;
 }
 
 .personalizacao p {
     color: var(--sombra-2);
+    color: #2B2928;
     font-size: 16px;
 }
 
@@ -50,12 +50,21 @@
 
 .flores h2 {
     color: var(--verde-secundario);
+    border: 1px solid #839474;
+    padding: 25px;
+    grid-row: span 2;
+    box-shadow: 0 2px 5px #DDDDDD;
+}
+
+.flores h2 {
+    color: #839474;
     font-size: 24px;
     margin-bottom: 10px;
 }
 
 .flores p {
     color: var(--text);
+    color: #2B2928;
     margin-bottom: 25px;
 }
 
@@ -67,12 +76,16 @@
     border-radius: 7px;
     background-color: var(--verde-secundario);
     color: var(--branco);
+    background-color: #839474;
+    color: #FFFFFF;
     cursor: pointer;
 }
 
 .flores .rosa {
     background-color: var(--rosa-secundário) ;
     color:var(--branco);
+    background-color: #FFC7C8;
+    color: var(--branco);
 }
 
 .cores {
@@ -190,6 +203,7 @@
 .icone-check{
     width: 20px;
     height: 20px;
+
 }
 /* produtos */
 

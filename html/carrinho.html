@@ -83,7 +83,7 @@
 
                 <p>R$ 79,90</p>
 
-                <button type="button">Excluir</button>
+                <button type="button">lixeira</button>
 
             </article>
             </div>
@@ -94,7 +94,7 @@
 
             <h3 class="pink">Resumo do pedido</h3>
 
-            <div>
+            <div class="div3">
                 <p>Subtotal: R$ 179,90</p>
                 <p>Entrega: R$ 15,00</p>
                 <p class="pink"><strong>Total:R$ 194,90</strong></p>
@@ -104,36 +104,43 @@
 
         <section>
 
-            <a href="produto.html">Continuar Comprando</a>
+            <button id="botao_comprar"><a href="produto.html">Continuar Comprando</a></button>
 
-            <a href="finalizar.html">Finalizar pedido</a>
+            <button id="botao_finalizar"><a href="finalizar.html">Finalizar pedido</a></button>
 
         </section>
 
     </main>
 
-    <footer>
 
-        <h2>FLORENTIA</h2>
-
-        <div>
-            <p>Instagram</p>
-            <p>WhatsApp</p>
-            <p>TikTok</p>
+        <footer class="rodape-florentia">
+    <div class="rodape-container">
+        <div class="rodape-marca">
+            <h2 class="logo-texto">FLORENTIA</h2>
+            <div class="redes-sociais">
+                <a href="#">
+                    <img src="../html/icons/instaverde.png" alt="Instagram">
+                </a>
+                <a href="#">
+                    <img src="../html/icons/zapverde.png" alt="WhatsApp">
+                </a>
+                <a href="#">
+                    <img src="../html/icons/tiktok.png" alt="TikTok">
+                </a>
+            </div>
         </div>
 
-        <div>
-            <p>Receba novidades e promoções</p>
-
-            <form>
-                <label for="email">Seu e-mail:</label>
-                <input type="email" id="email" name="email">
-
-                <button type="submit">Enviar</button>
+        <div class="rodape-newsletter">
+            <p class="newsletter-titulo">Receba novidades e promoções</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Seu e-mail" required>
+                <button type="submit" aria-label="Enviar">→</button>
             </form>
         </div>
-
-    </footer>
+    </div>
+</footer>
+</body>
+</html>
     <script src="../js/script.js"></script>
 
 </body>
