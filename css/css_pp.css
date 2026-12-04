@@ -1,7 +1,10 @@
+<<<<<<< Updated upstream
 @import url('https://fonts.googleapis.com/css2?family=Birthstone&family=Bowlby+One+SC&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Birthstone&family=Bowlby+One+SC&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Manrope:wght@200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 
 
+=======
+>>>>>>> Stashed changes
 :root {
     --font-serif: "Fraunces", Georgia, serif;
     --font-sans: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -14,22 +17,29 @@
     --cinza: #CCCCCC;
     --sombra-1: 0 24px 50px rgba(184, 84, 107, .16);
     --sombra-2: 0 32px 70px rgba(43, 33, 31, .22);
+<<<<<<< Updated upstream
     --rosa-secundário:#FFC7C8;
+=======
+>>>>>>> Stashed changes
   }
 
 .personalizacao {
-    background-color: var(--card);
+    background-color: #F6F6EC;
     padding: 35px 40px;
 }
 
 .personalizacao h1 {
-    color: var(--verde-principal);
+    color: #839474;
     font-size: 32px;
     margin-bottom: 10px;
 }
 
 .personalizacao p {
+<<<<<<< Updated upstream
     color: var(--sombra-2);
+=======
+    color: #2B2928;
+>>>>>>> Stashed changes
     font-size: 16px;
 }
 
@@ -41,6 +51,7 @@
 }
 
 .flores {
+<<<<<<< Updated upstream
     border: 1px solid var(--verde-secundario);
     padding: 25px;
     grid-row: span 2;
@@ -49,12 +60,26 @@
 
 .flores h2 {
     color: var(--verde-secundario);
+=======
+    border: 1px solid #839474;
+    padding: 25px;
+    grid-row: span 2;
+    box-shadow: 0 2px 5px #DDDDDD;
+}
+
+.flores h2 {
+    color: #839474;
+>>>>>>> Stashed changes
     font-size: 24px;
     margin-bottom: 10px;
 }
 
 .flores p {
+<<<<<<< Updated upstream
     color: var(--text);
+=======
+    color: #2B2928;
+>>>>>>> Stashed changes
     margin-bottom: 25px;
 }
 
@@ -64,14 +89,24 @@
     margin: 1%;
     border: none;
     border-radius: 7px;
+<<<<<<< Updated upstream
     background-color: var(--verde-secundario);
     color: var(--branco);
+=======
+    background-color: #839474;
+    color: #FFFFFF;
+>>>>>>> Stashed changes
     cursor: pointer;
 }
 
 .flores .rosa {
+<<<<<<< Updated upstream
     background-color: var(--rosa-secundário) ;
     color:var(--branco);
+=======
+    background-color: #FFC7C8;
+    color: var(--branco);
+>>>>>>> Stashed changes
 }
 
 .cores {
@@ -189,6 +224,7 @@
 .icone-check{
     width: 20px;
     height: 20px;
+<<<<<<< Updated upstream
 }
 /* produtos */
 
@@ -209,3 +245,6 @@
     display: block;
 
 }
+=======
+}
+>>>>>>> Stashed changes
