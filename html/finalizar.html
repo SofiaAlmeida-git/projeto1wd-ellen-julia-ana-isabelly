@@ -9,8 +9,6 @@
     <title>Florentia Flowers - Finalizar Pedido</title>
 </head>
 <body>
-    <script src="../js/script.js"></script>
-
     <header>
         <a class="logo" href="index.html"><h1>FLORENTIA</h1></a>
         <nav>
@@ -41,7 +39,7 @@
         <section class="dados-entrega">
             <h2>1. Dados de Entrega</h2>
 
-            <form class="formulario">
+            <form class="formulario" id="form-finalizar">
                 <label for="nome">Nome completo:</label>
                 <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
 
@@ -94,6 +92,10 @@
 
                 <button type="submit">Finalizar Pedido</button>
             </form>
+            <p id="mensagem-final" hidden>
+                Pedido finalizado com sucesso!
+                Obrigado por comprar na Florentia
+            </p>
         </section>
 
         <section class="resumo-pedido">
@@ -115,11 +117,22 @@
                 <h3>Luminária de Flor</h3>
                     <p>R$79,90</p>
             </div>
-
+            
+            
             <h2>Resumo do Pedido</h2>
-                <p>Subtotal:  R$159,90</p>
-                <P>Entrega:  R$15,00</P>
-            <h3>Total: R$174,90</h3>
+            <div id="lista-produtos"></div>
+            <p>
+                Subtotal:  
+                <span id="Subtotal">R$ 0,00</span>
+            </p>
+            <P>
+                Entrega:  
+                <span id="valor-entrega">R$ 0,00</span>
+            </P>
+            <h3>
+                Total: 
+                <span id="total">R$ 0,00</span>
+            </h3>
         </section>
 
         <section class="ajuda">
@@ -161,5 +174,6 @@
     </div>
     </footer>
     <script src="../javascript/news.js"></script>
+    <script src="../javascript/finalizar.js"></script>
 </body>
 </html>

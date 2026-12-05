@@ -20,12 +20,14 @@
     background-color: var(--branco);
     padding: 35px 7%;
 }
+
 .pagina-contato h1 {
     font-family: var(--font-serif);
     color: var(--rosa-principal);
     font-size: 60px;
     margin-bottom: 45px;
 }
+
 .pagina-contato .contato {
     display: flex;
     justify-content: space-between;
@@ -34,57 +36,68 @@
     max-width: 1100px;
     margin: 0 auto;
 }
+
 .pagina-contato .informacoes {
     width: 50%;
     display: flex;
     flex-direction: column;
     gap: 25px;
 }
+
 .pagina-contato .item {
     display: flex;
     align-items: center;
     gap: 20px;
 }
+
 .pagina-contato .item img {
     width: 45px;
     height: 45px;
     object-fit: contain;
 }
+
 .pagina-contato .item div {
     display: flex;
     flex-direction: column;
     gap: 5px;
 }
+
 .pagina-contato .item h2 {
     color: var(--rosa-principal);
     font-size: 18px;
     font-weight: normal;
     margin: 0;
 }
+
 .pagina-contato .item p {
     color: var(--text);
     font-size: 14px;
     margin: 0;
 }
+
 .pagina-contato .item a{
     color: var(--text);
     text-decoration: none;
 }
+
 .pagina-contato a:hover{
     text-decoration: underline;
 }
+
 .pagina-contato .mapa {
     position: relative;
     width: 100%;
     max-width: 500px;
     margin: 0 auto;
 }
+
 .pagina-contato .mapa img:first-child {
     width: 100%;
     height: 400px;
     object-fit: cover;
     display: block;
 }
+
 .pagina-contato .mapa .icone-localizacao {
     position: absolute;
     width: 55px;
@@ -93,6 +106,7 @@
     left: 40%;
     transform: translate(-50%, -50%);
 }
+
 .pagina-contato .botao-mapa {
     display: block;
     background-color: var(--verde-principal);
@@ -107,9 +121,11 @@
     border: none;
     transition: 0.3s;
 }
+
 .pagina-contato .botao-mapa:hover {
     background-color: var(--verde-secundario);
 }
+
 @media(max-width:768px){
     .pagina-contato h1{
         font-size: 40px;
@@ -132,6 +148,7 @@
     grid-template-columns: 1fr 1fr;
     gap: 20px;
 }
+
 .pagina-finalizar h1 {
     grid-column: 1 / 3;
     font-family: var(--font-serif);
@@ -140,25 +157,30 @@
     font-size: 50px;
     margin-bottom: 15px;
 }
+
 .dados-entrega {
     background-color: var(--branco);
     padding: 25px;
     border-radius: 10px;
 }
+
 .dados-entrega h2 {
     font-family: var(--font-serif);
     color: var(--verde-principal);
     font-size: 20px;
     margin-bottom: 20px;
 }
+
 .dados-entrega form {
     display: block;
 }
+
 .dados-entrega label {
     display: block;
     margin-top: 12px;
     color: var(--text);
 }
+
 .dados-entrega input[type="text"] {
     width: 100%;
     padding: 12px;
@@ -170,9 +192,11 @@
     color: #333;
     box-sizing: border-box;
 }
+
 .dados-entrega h2 {
     margin-top: 25px;
 }
+
 .dados-entrega input[type="radio"] {
     appearance: none;
     width: 15px;
@@ -183,15 +207,18 @@
     margin-right: 5px;
     cursor: pointer;
 }
+
 .dados-entrega input[type="radio"]:checked {
     background-color: var(--verde-principal);
     box-shadow: inset 0 0 0 3px white;
 }
+
 .dados-entrega .opcao {
     display: inline-flex;
     align-items: center;
     margin-right: 15px;
 }
+
 .dados-entrega button {
     width: 100%;
     padding: 12px;
@@ -202,9 +229,11 @@
     border-radius: 5px;
     cursor: pointer;
 }
+
 .dados-entrega button:hover {
     background-color: #d98c91;
 }
+
 .resumo-pedido {
     background-color: white;
     padding: 25px;
@@ -212,11 +241,13 @@
     border-radius: 5px;
     height: fit-content;
 }
+
 .resumo-pedido h2 {
     font-family: var(--font-serif);
     color: var(--verde-principal);
     margin-bottom: 20px;
 }
+
 .produto {
     display: flex;
     align-items: center;
@@ -224,37 +255,59 @@
     padding: 15px 0;
     border-bottom: 1px solid #ddd;
 }
+
 .produto img {
     width: 95px;
     height: 95px;
     object-fit: cover;
     border-radius: 5px;
 }
+
 .produto h3 {
     font-family: var(--font-serif);
     color: var(--verde-principal);
     font-size: 16px;
 }
+
 .produto p {
     color: var(--text);
 }
+
 .ajuda {
     display: flex;
     align-items: center;
     gap: 15px;
     padding: 20px;
 }
+
 .ajuda img {
     width: 45px;
     height: 45px;
 }
+
 .ajuda a{
     color: var(--textl);
     text-decoration: none;
 }
+
 .ajuda a:hover{
     text-decoration: underline;
 }
+
+#mensagem-final {
+    background-color: #e5f0df;
+    color: #40583b;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+
+#mensagem-final[hidden] {
+    display: none;
+}
+
 @media (max-width: 768px) {
     .pagina-finalizar {
         grid-template-columns: 1fr;
