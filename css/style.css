@@ -100,9 +100,8 @@ a {
 }
 
 .rodape-florentia {
-    background-color: var(--card);
+    background-color: var(--branco);
     padding: 50px 20px;
-    border-top: 1px solid var(--cinza);
     margin-top: 60px;
 }
 
@@ -128,7 +127,7 @@ a {
     font-size: 28px;
     font-weight: 400;
     letter-spacing: 6px;
-    color: var(--text);
+    color: var(--verde-principal);
     margin: 0;
 }
 

@@ -44,7 +44,7 @@
             <div id="quadrado">
             <article class="retangulo">
                 
-                <img src="img/buque_tulipa.jpeg" alt="Buquê de Tulipas"  width="170px" height="150px">
+                <img class="imgs" src="img/buque_tulipa.jpeg" alt="Buquê de Tulipas"  width="170px" height="150px">
 
                  <div>
                     <h3>Buquê de Tulipas</h3>
@@ -53,13 +53,13 @@
                     <p>R$ 70,00</p>
                  
 
-                <button type="button">Excluir</button>
+                <button class="lixeiras" type="button"><img src="icons/lixeira.svg" alt="lixeira/Excluir"></button>
 
             </article>
 
             <article class="retangulo">
 
-                <img src="img/chaveiros.jpg" alt="Trio de Chaveiros" width="170" height="150">
+                <img class="imgs" src="img/chaveiros.jpg" alt="Trio de Chaveiros" width="170" height="150">
 
                 <div>
                     <h3>Trio de Chaveiros</h3>
@@ -68,13 +68,13 @@
 
                 <p>R$ 30,00</p>
 
-                <button type="button">Excluir</button>
+                <button class="lixeiras" type="button"><img src="icons/lixeira.svg" alt="lixeira/Excluir"></button>
 
             </article>
 
             <article class="retangulo">
 
-                <img src="img/Vaso_copodleite.jpeg" alt="Luminária de Flor" width="170px" height="150px">
+                <img class="imgs" src="img/Vaso_copodleite.jpeg" alt="Luminária de Flor" width="170px" height="150px">
 
                 <div>
                     <h3>Luminária de Flor</h3>
@@ -83,7 +83,7 @@
 
                 <p>R$ 79,90</p>
 
-                <button type="button">lixeira</button>
+                <button class="lixeiras" type="button"><img src="icons/lixeira.svg" alt="lixeira/Excluir"></button>
 
             </article>
             </div>
@@ -95,18 +95,27 @@
             <h3 class="pink">Resumo do pedido</h3>
 
             <div class="div3">
-                <p>Subtotal: R$ 179,90</p>
-                <p>Entrega: R$ 15,00</p>
-                <p class="pink"><strong>Total:R$ 194,90</strong></p>
+                <div class="resumo">
+                    <p>Subtotal:</p>
+                    <p>R$ 179,90</p>
+            </div>
+            <div class="resumo">
+                <p>Entrega:</p>
+                <p>R$ 15,00</p>
+            </div>
+
+            <div class="resumo pink">
+                <p><strong>Total:</strong></p>
+                <p><strong>R$ 194,90</strong></p>
             </div>
 
         </section>
 
-        <section>
+        <section id="botoes">
 
-            <button id="botao_comprar"><a href="produto.html">Continuar Comprando</a></button>
+            <a id="botao_comprar" href="produto.html">Continuar Comprando</a>
 
-            <button id="botao_finalizar"><a href="finalizar.html">Finalizar pedido</a></button>
+            <a id="botao_finalizar" href="finalizar.html">Finalizar pedido</a>
 
         </section>
 
@@ -139,8 +148,6 @@
         </div>
     </div>
 </footer>
-</body>
-</html>
     <script src="../js/script.js"></script>
 
 </body>
