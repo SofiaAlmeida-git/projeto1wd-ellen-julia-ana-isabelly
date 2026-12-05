@@ -10,7 +10,7 @@
   --branco: #FFFFFF;
   --cinza: #CCCCCC;
   --sombra-1: 0 24px 50px rgba(184, 84, 107, .16);
-  --sombra-2: 0 32px 70px rgba(43, 33, 31, .22);
+  --sombra-2: 0 32px 70px rgba(43, 33, 31, .22);}
 
     /*Sobre nos*/
 
@@ -25,7 +25,7 @@
     margin-bottom: 40px;
 
 }
-}
+
 #titulo {
     color: var(--rosa_segundario);
 }
@@ -73,7 +73,7 @@ main {
     border-radius: 10px;
     gap: 20px;
 }
-#quadrado {
+.quadrado {
     border: 1px groove var(--cinza);
     padding: 20px;
     border-radius: 10px;
