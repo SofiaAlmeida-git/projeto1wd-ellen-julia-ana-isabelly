@@ -1,4 +1,4 @@
-
+//Barra de pesquisa
 
 const btnlupa = document.getElementById('btnlupa');
 const campobusca = document.getElementById('campobusca');

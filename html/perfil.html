@@ -9,14 +9,14 @@
 </head>
 <body>
     <main class="container">
-        <form>
+        <form id="form-login">
             <h1>Login</h1>
             <div class="input-box">
-                <input placeholder="Usuário" type="email"/>
+                <input id="email-login" placeholder="Usuário" type="email" required/>
                 <i class="bx bxs-user"></i>
             </div>
             <div class="input-box">
-                <input placeholder="Senha" type="password"/>
+                <input id="senha-login" placeholder="Senha" type="password" required/>
                 <i class="bx bxs-lock-alt"></i>
             </div>
             <div class="remember-forgot">
@@ -24,16 +24,16 @@
                     <input type="checkbox"/>
                     Lembrar minha senha
                 </label>
-                <a href="#">Esqueci a senha</a> <!--aprender a criar uma página de recuperação de senha-->
+                <a href="../html/esqueci-senha.html">Esqueci a senha</a>
             </div>
             <div class="login">
                 <button type="submit" class="btn-login">Login</button>
             </div>
                 <div class="register-link">
-                    <p>Não tem uma conta? <a href="cadastrar.html">Cadastra-se</a></p>
+                    <p>Não tem uma conta? <a href="../html/cadastro.html">Cadastra-se</a></p>
                 </div>
-            </form>
         </form>
-    </main> 
+    </main>
+    <script src="../javascript/login.js"></script>
 </body>
 </html>
