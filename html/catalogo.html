@@ -9,13 +9,12 @@
     <title>Florentia Flowers - Catálogo</title>
 </head>
 <body>
-    <script src="../js/script.js"></script>
     <header>
         <a class="logo" href="index.html"><h1>FLORENTIA</h1></a>
         <nav>
             <ul class="menu">
-                <li class="ativo"><a href="index.html">Início</a></li>
-                <li><a href="catalogo.html">Produtos</a></li>
+                <li><a href="index.html">Início</a></li>
+                <li class="ativo"><a href="catalogo.html">Produtos</a></li>
                 <li><a href="sobre.html">Sobre</a></li>
                 <li><a href="contato.html">Contatos</a></li>
             </ul>
@@ -23,7 +22,10 @@
 
         <div class="icones">
             <ul>
-                <li><img src="icons/lupa.svg" alt="Pesquisar"></li>
+                <div class="caixa-busca">
+                    <input type="search" id="campobusca" class="input-busca" placeholder="Pesquisar produtos...">
+                    <li><button type="button" id="btnlupa" class="btn-lupa"><img src="icons/lupa.svg" alt="Pesquisar"></button></li>
+                </div>
                 <li><a href="perfil.html">
                     <img src="icons/pessoa.png" alt="Perfil">
                 </a></li>
@@ -92,22 +94,22 @@
             <!-- Categoria: Cor -->
             <div class="grupo-filtro">
                 <h4 class="subtitulo-filtro">Cor</h4>
-                <label class="filtro-item"><span class="bolinha-cor bg-vermelho"></span> Vermelho</label>
-                <label class="filtro-item"><span class="bolinha-cor bg-rosa"></span> Rosa</label>
-                <label class="filtro-item"><span class="bolinha-cor bg-amarelo"></span> Amarelo</label>
-                <label class="filtro-item"><span class="bolinha-cor bg-branco"></span> Branco</label>
-                <label class="filtro-item"><span class="bolinha-cor bg-roxo"></span> Roxo</label>
-                <label class="filtro-item"><span class="bolinha-cor bg-outros"></span> Outros</label>
+                <label class="filtro-item"><input type="checkbox"><span class="bolinha-cor bg-vermelho"></span> Vermelho</label>
+                <label class="filtro-item"><input type="checkbox"><span class="bolinha-cor bg-rosa"></span> Rosa</label>
+                <label class="filtro-item"><input type="checkbox"><span class="bolinha-cor bg-amarelo"></span> Amarelo</label>
+                <label class="filtro-item"><input type="checkbox"><span class="bolinha-cor bg-branco"></span> Branco</label>
+                <label class="filtro-item"><input type="checkbox"><span class="bolinha-cor bg-roxo"></span> Roxo</label>
+                <label class="filtro-item"><input type="checkbox"><span class="bolinha-cor bg-outros"></span> Outros</label>
             </div>
 
             <!-- Categoria: Preço -->
             <div class="grupo-filtro">
                 <h4 class="subtitulo-filtro">Preço</h4>
                 <div class="inputs-preco">
-                    <input type="text" placeholder="Mín, R$">
-                    <input type="text" placeholder="Máx, R$">
+                    <input type="number" placeholder="Mín, R$">
+                    <input type="number" placeholder="Máx, R$">
+                </div>
             </div>
-        </div>
 
             <button class="btn-aplicar">Aplicar Filtros</button>
 
@@ -280,5 +282,6 @@
         </div>
     </div>
 </footer>
+    <script src="../javascript/script.js"></script>
 </body>
 </html>

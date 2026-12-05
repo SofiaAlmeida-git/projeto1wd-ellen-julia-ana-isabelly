@@ -222,3 +222,27 @@ a {
         width: 240px;
     }
 }
+
+.caixa-busca {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.input-busca {
+    display: none;
+    padding: 6px 12px;
+    border: 1px solid var(--cinza);
+    border-radius: 20px;
+    outline: none;
+}
+
+.input-busca.ativo {
+    display: inline-block;
+}
+
+.btn-lupa {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}

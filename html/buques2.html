@@ -9,13 +9,12 @@
     <title>Florentia Flowers - catálogo</title>
 </head>
 <body>
-    <script src="../js/script.js"></script>
     <header>
         <a class="logo" href="index.html"><h1>FLORENTIA</h1></a>
         <nav>
             <ul class="menu">
-                <li class="ativo"><a href="index.html">Início</a></li>
-                <li><a href="catalogo.html">Produtos</a></li>
+                <li><a href="index.html">Início</a></li>
+                <li class="ativo"><a href="catalogo.html">Produtos</a></li>
                 <li><a href="sobre.html">Sobre</a></li>
                 <li><a href="contato.html">Contatos</a></li>
             </ul>
@@ -23,7 +22,10 @@
 
         <div class="icones">
             <ul>
-                <li><img src="icons/lupa.svg" alt="Pesquisar"></li>
+                <div class="caixa-busca">
+                    <input type="search" id="campobusca" class="input-busca" placeholder="Pesquisar produtos...">
+                    <li><button type="button" id="btnlupa" class="btn-lupa"><img src="icons/lupa.svg" alt="Pesquisar"></button></li>
+                </div>
                 <li><a href="perfil.html">
                     <img src="icons/pessoa.png" alt="Perfil">
                 </a></li>
@@ -255,5 +257,6 @@
         </div>
     </div>
 </footer>
+    <script src="../javascript/script.js"></script>
 </body>
 </html>
