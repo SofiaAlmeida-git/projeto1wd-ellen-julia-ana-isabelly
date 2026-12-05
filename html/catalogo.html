@@ -82,36 +82,36 @@
             <h3 class="titulo-filtros">Filtrar por:</h3>
 
             <!-- Categoria: Tipo -->
-            <div class="grupo-filtro">
+           <div class="grupo-filtro">
                 <h4 class="subtitulo-filtro">Tipo</h4>
-                <label class="filtro-item"><input type="checkbox"> Buquês</label>
-                <label class="filtro-item"><input type="checkbox"> Flores Avulsas</label>
-                <label class="filtro-item"><input type="checkbox"> Chaveiros</label>
-                <label class="filtro-item"><input type="checkbox"> Luminárias</label>
-                <label class="filtro-item"><input type="checkbox"> Outros</label>
+                <label class="filtro-item"><input type="checkbox" value="buques"> Buquês</label>
+                <label class="filtro-item"><input type="checkbox" value="flor-avulsa"> Flores Avulsas</label>
+                <label class="filtro-item"><input type="checkbox" value="chaveiro"> Chaveiros</label>
+                <label class="filtro-item"><input type="checkbox" value="luminaria"> Luminárias</label>
+                <label class="filtro-item"><input type="checkbox" value="outros"> Outros</label>
             </div>
 
             <!-- Categoria: Cor -->
             <div class="grupo-filtro">
                 <h4 class="subtitulo-filtro">Cor</h4>
-                <label class="filtro-item"><input type="checkbox"><span class="bolinha-cor bg-vermelho"></span> Vermelho</label>
-                <label class="filtro-item"><input type="checkbox"><span class="bolinha-cor bg-rosa"></span> Rosa</label>
-                <label class="filtro-item"><input type="checkbox"><span class="bolinha-cor bg-amarelo"></span> Amarelo</label>
-                <label class="filtro-item"><input type="checkbox"><span class="bolinha-cor bg-branco"></span> Branco</label>
-                <label class="filtro-item"><input type="checkbox"><span class="bolinha-cor bg-roxo"></span> Roxo</label>
-                <label class="filtro-item"><input type="checkbox"><span class="bolinha-cor bg-outros"></span> Outros</label>
+                <label class="filtro-item"><input type="checkbox" class="filtro-cor" value="vermelho"><span class="bolinha-cor bg-vermelho"></span> Vermelho</label>
+                <label class="filtro-item"><input type="checkbox" class="filtro-cor" value="rosa"><span class="bolinha-cor bg-rosa"></span> Rosa</label>
+                <label class="filtro-item"><input type="checkbox" class="filtro-cor" value="amarelo"><span class="bolinha-cor bg-amarelo"></span> Amarelo</label>
+                <label class="filtro-item"><input type="checkbox" class="filtro-cor" value="branco"><span class="bolinha-cor bg-branco"></span> Branco</label>
+                <label class="filtro-item"><input type="checkbox" class="filtro-cor" value="roxo"><span class="bolinha-cor bg-roxo"></span> Roxo</label>
+                <label class="filtro-item"><input type="checkbox" class="filtro-cor" value="outros"><span class="bolinha-cor bg-outros"></span> Outros</label>
             </div>
 
             <!-- Categoria: Preço -->
             <div class="grupo-filtro">
                 <h4 class="subtitulo-filtro">Preço</h4>
                 <div class="inputs-preco">
-                    <input type="number" placeholder="Mín, R$">
-                    <input type="number" placeholder="Máx, R$">
-                </div>
+                    <input type="text" id="preco-min" placeholder="Mín, R$">
+                    <input type="text" id="preco-max" placeholder="Máx, R$">
             </div>
+        </div>
 
-            <button class="btn-aplicar">Aplicar Filtros</button>
+            <button id="btn-aplicar-filtros" class="btn-aplicar">Aplicar Filtros</button>
 
             <button class="btn-diy"><a href="../html/produto.html">Faça seu próprio buquê</a></button>
         </div>
@@ -121,7 +121,7 @@
         
             <div class="grelha-catalogo">
                 <!-- Produto 1 -->
-                <div class="card-loja">
+                <div class="card-loja" data-tipo="buques" data-cor="rosa" data-preco="70.00">
                     <img src="../html/img/buque_tulipa.jpeg" alt="Buquê de Tulipas">
                     <div class="card-info">
                         <div class="textos-card">
@@ -137,7 +137,7 @@
 
             <!-- Produto 2 -->
 
-            <div class="card-loja">
+            <div class="card-loja" data-tipo="chaveiro" data-cor="outros" data-preco="10.00">
                 <img src="../html/img/chaveiros.jpg" alt="Chaveiro flores">
                 <div class="card-info">
                     <div class="textos-card">
@@ -152,7 +152,7 @@
 
             <!-- Produto 3 -->
 
-            <div class="card-loja">
+            <div class="card-loja" data-tipo="buques" data-cor="vermelho" data-preco="30.00">
                 <img src="../html/img/Imagens florentia/arranjo de fio felpudo.jpg" alt="Vaso de Lírios Vermelhos">
                 <div class="card-info">
                     <div class="textos-card">
@@ -167,7 +167,7 @@
 
             <!-- Produto 4 -->
 
-            <div class="card-loja">
+            <div class="card-loja" data-tipo="outros" data-cor="branco" data-cor="rosa" data-preco="50.00">
                 <img src="../html/img/Imagens florentia/bolo.jpg" alt="Bolo de aniversário">
                 <div class="card-info">
                     <div class="textos-card">
@@ -182,7 +182,7 @@
             
             <!-- Produto 5 -->
 
-            <div class="card-loja">
+            <div class="card-loja" data-tipo="buques" data-cor="outros" data-preco="109.90">
                 <img src="../html/img/Imagens florentia/Bouquet 💐 you deserve_.jpg" alt="Buquê Ursinhos Carinhosos">
                 <div class="card-info">
                     <div class="textos-card">
@@ -197,7 +197,7 @@
 
             <!-- Produto 6 -->
 
-            <div class="card-loja">
+            <div class="card-loja" data-tipo="buques" data-cor="amarelo" data-preco="109.90">
                 <img src="../html/img/Imagens florentia/buquebella.jpg" alt="Buquê Bela e a Fera">
                 <div class="card-info">
                     <div class="textos-card">
@@ -212,7 +212,7 @@
 
             <!-- Produto 7 -->
 
-            <div class="card-loja">
+            <div class="card-loja" data-tipo="buques" data-cor="rosa" data-cor="amarelo" data-preco="150.00">
                 <img src="../html/img/Imagens florentia/buquemisto.jpg" alt="Buquê Jardim Encantado">
                 <div class="card-info">
                     <div class="textos-card">
@@ -227,7 +227,7 @@
 
             <!-- Produto 8 -->
 
-            <div class="card-loja">
+            <div class="card-loja" data-tipo="buques" data-cor="vermelho" data-preco="109.90">
                 <img src="../html/img/Imagens florentia/bouquet.jpg" alt="Buquê Homem-Aranha">
                 <div class="card-info">
                     <div class="textos-card">
@@ -282,6 +282,6 @@
         </div>
     </div>
 </footer>
-    <script src="../javascript/script.js"></script>
+    <script src="../javascript/filtro.js"></script>
 </body>
 </html>

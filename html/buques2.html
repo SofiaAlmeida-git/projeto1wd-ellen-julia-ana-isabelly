@@ -84,34 +84,36 @@
             <!-- Categoria: Tipo -->
             <div class="grupo-filtro">
                 <h4 class="subtitulo-filtro">Tipo</h4>
-                <label class="filtro-item"><input type="checkbox"> Buquês</label>
-                <label class="filtro-item"><input type="checkbox"> Flores Avulsas</label>
-                <label class="filtro-item"><input type="checkbox"> Chaveiros</label>
-                <label class="filtro-item"><input type="checkbox"> Luminárias</label>
-                <label class="filtro-item"><input type="checkbox"> Outros</label>
+                <label class="filtro-item"><input type="checkbox" value="buques"> Buquês</label>
+                <label class="filtro-item"><input type="checkbox" value="flor-avulsa"> Flores Avulsas</label>
+                <label class="filtro-item"><input type="checkbox" value="chaveiro"> Chaveiros</label>
+                <label class="filtro-item"><input type="checkbox" value="luminaria"> Luminárias</label>
+                <label class="filtro-item"><input type="checkbox" value="outros"> Outros</label>
             </div>
 
             <!-- Categoria: Cor -->
             <div class="grupo-filtro">
                 <h4 class="subtitulo-filtro">Cor</h4>
-                <label class="filtro-item"><span class="bolinha-cor bg-vermelho"></span> Vermelho</label>
-                <label class="filtro-item"><span class="bolinha-cor bg-rosa"></span> Rosa</label>
-                <label class="filtro-item"><span class="bolinha-cor bg-amarelo"></span> Amarelo</label>
-                <label class="filtro-item"><span class="bolinha-cor bg-branco"></span> Branco</label>
-                <label class="filtro-item"><span class="bolinha-cor bg-roxo"></span> Roxo</label>
-                <label class="filtro-item"><span class="bolinha-cor bg-outros"></span> Outros</label>
+                <label class="filtro-item"><input type="checkbox" class="filtro-cor" value="vermelho"><span class="bolinha-cor bg-vermelho"></span> Vermelho</label>
+                <label class="filtro-item"><input type="checkbox" class="filtro-cor" value="rosa"><span class="bolinha-cor bg-rosa"></span> Rosa</label>
+                <label class="filtro-item"><input type="checkbox" class="filtro-cor" value="amarelo"><span class="bolinha-cor bg-amarelo"></span> Amarelo</label>
+                <label class="filtro-item"><input type="checkbox" class="filtro-cor" value="branco"><span class="bolinha-cor bg-branco"></span> Branco</label>
+                <label class="filtro-item"><input type="checkbox" class="filtro-cor" value="roxo"><span class="bolinha-cor bg-roxo"></span> Roxo</label>
+                <label class="filtro-item"><input type="checkbox" class="filtro-cor" value="outros"><span class="bolinha-cor bg-outros"></span> Outros</label>
             </div>
 
             <!-- Categoria: Preço -->
             <div class="grupo-filtro">
                 <h4 class="subtitulo-filtro">Preço</h4>
                 <div class="inputs-preco">
-                    <input type="text" placeholder="Mín, R$">
-                    <input type="text" placeholder="Máx, R$">
+                    <input type="text" id="preco-min" placeholder="Mín, R$">
+                    <input type="text" id="preco-max" placeholder="Máx, R$">
             </div>
         </div>
 
-            <button class="btn-aplicar">Aplicar Filtros</button>
+            <button id="btn-aplicar-filtros" class="btn-aplicar">Aplicar Filtros</button>
+
+             <button class="btn-diy"><a href="../html/produto.html">Faça seu próprio buquê</a></button>
         </div>
         </aside>
 
@@ -119,7 +121,7 @@
         
             <div class="grelha-catalogo">
                 <!-- Produto 1 -->
-                <div class="card-loja">
+                <div class="card-loja" data-tipo="buques" data-cor="branco" data-preco="109.90">
                 <img src="../html/img/Imagens florentia/liriobuque.jpg" alt="Buquê Lírio">
                 <div class="card-info">
                     <div class="textos-card">
@@ -134,7 +136,7 @@
 
             <!-- Produto 2 -->
 
-            <div class="card-loja">
+            <div class="card-loja" data-tipo="buques" data-cor="branco" data-preco="109.90">
                 <img src="../html/img/Imagens florentia/margaridasbuque.jpg" alt="Buquê Margaridas">
                 <div class="card-info">
                     <div class="textos-card">
@@ -149,7 +151,7 @@
 
             <!-- Produto 3 -->
 
-            <div class="card-loja">
+            <div class="card-loja" data-tipo="buques" data-cor="outros" data-preco="109.90">
                     <img src="../html/img/Imagens florentia/onepiecebuque.jpg" alt="Buquê One Piece">
                     <div class="card-info">
                         <div class="textos-card">
@@ -165,7 +167,7 @@
 
             <!-- Produto 4 -->
 
-            <div class="card-loja">
+            <div class="card-loja" data-tipo="buques" data-cor="vermelho" data-preco="109.90">
                 <img src="../html/img/Imagens florentia/tulipasred.jpg" alt="Buquê Tulipas Vermelhas">
                 <div class="card-info">
                     <div class="textos-card">
@@ -180,7 +182,7 @@
             
             <!-- Produto 5 -->
 
-            <div class="card-loja">
+            <div class="card-loja" data-tipo="buques" data-cor="amarelo" data-preco="80.00">
                 <img src="../html/img/Imagens florentia/vasogirassol.jpg" alt="Vaso Girassol">
                 <div class="card-info">
                     <div class="textos-card">
@@ -195,7 +197,7 @@
 
             <!-- Produto 6 -->
 
-            <div class="card-loja">
+            <div class="card-loja" data-tipo="buques" data-cor="outros" data-preco="80.00">
                 <img src="../html/img/Imagens florentia/vasopastel.jpg" alt="Vaso Flores Pastel">
                 <div class="card-info">
                     <div class="textos-card">
@@ -257,6 +259,6 @@
         </div>
     </div>
 </footer>
-    <script src="../javascript/script.js"></script>
+    <script src="../javascript/filtro.js"></script>
 </body>
 </html>
