@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Birthstone&family=Bowlby+One+SC&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Birthstone&family=Bowlby+One+SC&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Manrope:wght@200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+  --font-serif: "Fraunces", Georgia, serif;
+  --font-sans: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --card: #F6f6ec;
+  --text: #2B2928;
+  --verde-principal: #839474;
+  --verde-secundario: #9db98b;
+  --rosa-principal: #FF8989;
+  --branco: #FFFFFF;
+  --cinza: #CCCCCC;
+  --sombra-1: 0 24px 50px rgba(184, 84, 107, .16);
+  --sombra-2: 0 32px 70px rgba(43, 33, 31, .22);
+  --sombra-3: rgba(0, 0, 0, 0.2);
+  --transparente: rgba(255, 255, 255, .2);
+  --rosa: #e45252;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--font-serif);
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url("../html/img/Coração\ Rosa\ Suave\ em\ Fundo\ Marfim.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.container {
+    width: 420px;
+    background-color: transparent;
+    border: 2px solid var(--transparente);
+    border-radius: 10px;
+    color: var(--rosa);
+    padding: 30px 40px;
+    box-shadow: 0 0 10px var(--sombra-3);
+    backdrop-filter: blur(50px);
+}
+
+.container h1 {
+    font-size: 36px;
+    text-align: center;
+}
+
+.input-box {
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+}
+
+.input-box input {
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    border: 2px solid var(--transparente);
+    border-radius: 40px;
+    font-size: 16px;
+    color: var(--rosa);
+    outline: none;
+    padding: 20px 45px 20px 20px;
+}
+
+.input-box input::placeholder {
+    color: var(--rosa);
+}
+
+.input-box i {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+}
+
+.remember-forgot {
+    display: flex;
+    justify-content: space-between;
+    margin: -15px 0 15px;
+}
+
+.remember-forgot label input {
+    accent-color: var(--card);
+    margin-right: 5px;
+    background-color: var(--branco);
+}
+
+.remember-forgot a {
+    color: var(--rosa);
+    text-decoration: none;
+}
+
+.remember-forgot a:hover {
+    text-decoration: underline;
+}
+
+.btn-login {
+    width: 100%;
+    height: 50px;
+    background-color: var(--card);
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 16px;
+    color: var(--rosa);
+    font-weight: bold;
+    box-shadow: var(--sombra-3);
+    text-align: center;
+    line-height: 50px;
+    margin-top: 20px;
+    transition: 0.3s ease;
+}
+
+.btn-login:hover {
+    background-color: transparent;
+    border: 2px solid var(--transparente);
+    color: var(--card);
+    transition: 0.5s;
+}
+
+.register-link {
+    font-size: 14px;
+    text-align: center;
+    margin: 20px 0 15px;
+}
+
+.register-link a {
+    color: var(--rosa);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}
