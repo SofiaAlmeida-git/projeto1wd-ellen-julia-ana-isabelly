@@ -58,7 +58,7 @@
                 <input type="text" id="cep" name="cep" placeholder="CEP" required>
         
                 <label for="complemento">Complemento:</label>
-                <input type="text" id="complemento" name="complemento" placeholder="Complemento" required>
+                <input type="text" id="complemento" name="complemento" placeholder="Complemento">
         
                 <h2>Forma de Entrega</h2>
                     <div class="opcoes">
@@ -92,13 +92,12 @@
                         </label>
                     </div>
 
-                <button type="submit">Finalizar produto</button>
+                <button type="submit">Finalizar Pedido</button>
             </form>
         </section>
 
         <section class="resumo-pedido">
-            <h2>Resumo do Pedido</h2>
-
+           
             <div class="produto">
                 <img src="img/buque_tulipa.jpeg" alt="Buquê de Tulipas" width="100">
                 <h3>Buquê de Tulipas</h3>
@@ -117,7 +116,7 @@
                     <p>R$79,90</p>
             </div>
 
-            <h2>Resumo do pedido</h2>
+            <h2>Resumo do Pedido</h2>
                 <p>Subtotal:  R$159,90</p>
                 <P>Entrega:  R$15,00</P>
             <h3>Total: R$174,90</h3>
@@ -128,9 +127,38 @@
             <div>
                 <h2>Precisa de ajuda?</h2>
                 <p>Fale conosco pelo WhatsApp</p>
-                <p>(84) 994002-8922</p>
+                <a href="https://wa.me/5584994285887" target="_blank"> 
+                (84) 99428-5887
+                </a>
             </div>
         </section>
     </main>
+
+    <footer class="rodape-florentia">
+    <div class="rodape-container">
+        <div class="rodape-marca">
+            <h2 class="logo-texto">FLORENTIA</h2>
+            <div class="redes-sociais">
+                <a href="https://www.instagram.com/by.florentiaflowers?gwpx=MTkwYjhlaGR3eGxqYQ==" target="_blank">
+                    <img src="../html/icons/instaverde.png" alt="Instagram">
+                </a>
+                <a href="https://wa.me/5584994285887" target="_blank">
+                    <img src="../html/icons/zapverde.png" alt="WhatsApp">
+                </a>
+                <a href="https://www.tiktok.com/@by.florentiaflowers" target="_blank">
+                    <img src="../html/icons/tiktok.png" alt="TikTok">
+                </a>
+            </div>
+        </div>
+
+        <div class="rodape-newsletter">
+            <p class="newsletter-titulo">Receba novidades e promoções</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Seu e-mail" required>
+                <button type="submit" aria-label="Enviar">→</button>
+            </form>
+        </div>
+    </div>
+    </footer>
 </body>
 </html>

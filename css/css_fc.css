@@ -17,15 +17,14 @@
 
 /* Página de contato */
 .pagina-contato {
-    background-color: var(--card);
+    background-color: var(--branco);
     padding: 35px 7%;
 }
 .pagina-contato h1 {
-    color: var(--rosa-principal);
     font-family: var(--font-serif);
+    color: var(--rosa-principal);
     font-size: 60px;
     margin-bottom: 45px;
-    font-weight: normal;
 }
 .pagina-contato .contato {
     display: flex;
@@ -63,25 +62,34 @@
     margin: 0;
 }
 .pagina-contato .item p {
-    color: var(--verde-secundario);
+    color: var(--text);
     font-size: 14px;
     margin: 0;
 }
+.pagina-contato .item a{
+    color: var(--text);
+    text-decoration: none;
+}
+.pagina-contato a:hover{
+    text-decoration: underline;
+}
 .pagina-contato .mapa {
     position: relative;
-    width: 650px;
+    width: 100%;
+    max-width: 500px;
     margin: 0 auto;
 }
 .pagina-contato .mapa img:first-child {
-    width: 600px;
-    height: 350px;
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
     display: block;
 }
 .pagina-contato .mapa .icone-localizacao {
     position: absolute;
     width: 55px;
     height: 55px;
-    top: 50%;
+    top: 60%;
     left: 40%;
     transform: translate(-50%, -50%);
 }
@@ -93,12 +101,26 @@
     text-align: center;
     padding: 12px;
     border-radius: 10px;
-    width: 280px;
+    width: 280PX;
+    max-width: 100%;
     margin: 20px auto;
     border: none;
+    transition: 0.3s;
 }
 .pagina-contato .botao-mapa:hover {
     background-color: var(--verde-secundario);
+}
+@media(max-width:768px){
+    .pagina-contato h1{
+        font-size: 40px;
+    }
+    .pagina-contato .contato{
+        flex-direction: column;
+        gap: 35px;
+    }
+    .pagina-contato .informacoes{
+        width: 100%;
+    }
 }
 
 /* Página de Finalizar Pedido */
@@ -165,12 +187,9 @@
     background-color: var(--verde-principal);
     box-shadow: inset 0 0 0 3px white;
 }
-.dados-entrega label[for="entrega"],
-.dados-entrega label[for="retirada"],
-.dados-entrega label[for="pix"],
-.dados-entrega label[for="cartao"],
-.dados-entrega label[for="boleto"] {
-    display: inline;
+.dados-entrega .opcao {
+    display: inline-flex;
+    align-items: center;
     margin-right: 15px;
 }
 .dados-entrega button {
@@ -228,6 +247,13 @@
 .ajuda img {
     width: 45px;
     height: 45px;
+}
+.ajuda a{
+    color: var(--textl);
+    text-decoration: none;
+}
+.ajuda a:hover{
+    text-decoration: underline;
 }
 @media (max-width: 768px) {
     .pagina-finalizar {
