@@ -10,7 +10,6 @@
     <title>Florentia Flowers - Personalize seu buquê</title>
 </head>
 <body>
-    <script src="../js/script.js"></script>
     <header>
         <a class="logo" href="index.html"><h1>FLORENTIA</h1></a>
         <nav>
@@ -125,12 +124,13 @@
     
             <div class="rodape-newsletter">
                 <p class="newsletter-titulo">Receba novidades e promoções</p>
-                <form class="newsletter-form">
-                    <input type="email" placeholder="Seu e-mail" required>
+                <form id="form-newsletter" class="newsletter-form">
+                    <input type="email" id="email-newsletter" placeholder="Seu e-mail" required>
                     <button type="submit" aria-label="Enviar">→</button>
                 </form>
             </div>
         </div>
     </footer>
+    <script src="../javascript/news.js"></script>
 </body>
 </html>
