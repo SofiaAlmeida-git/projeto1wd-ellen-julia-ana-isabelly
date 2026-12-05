@@ -21,7 +21,6 @@ A identidade visual utiliza uma combinação de verde, rosa e tons de creme, tra
 - **Finalização de pedidos:** formulário com dados de entrega e opções de pagamento.
 - **Sobre a loja:** apresentação da história da Florentia.
 - **Página de contato:** informações para comunicação com a loja.
-- **Modo escuro:** opção para alternar entre temas claro e escuro.
 - **Design responsivo:** adaptação para computadores, tablets e celulares.
 
 ## Tecnologias utilizadas
