@@ -26,3 +26,32 @@ campobusca.addEventListener('input', () => {
         }
     });
 });
+
+/* adicionar ao carrinho*/
+const botoesAdicionar = document.querySelectorAll(".btn-carrinho")
+for (let i = 0; i < botoesAdicionar.length; i++) {
+    
+    botoesAdicionar[i].addEventListener("click", function(event) {
+        const card = event.target.closest(".card-loja");
+         
+        const nome = card.querySelector(".nome-item").textContent;
+
+        const preco = Number(card.dataset.preco);
+
+        const imagem = card.querySelector("img").getAttribute("src");
+
+        let carrinho = JSON.parse(localStorage.getItem("carrinho"))  || [];
+
+        let produtoExistente = carrinho.find(function(produto) {
+            return produto.nome === nome;
+        });
+
+        if (produtoExistente) {
+            produtoExistente.quantidade++;
+        }
+        else {carrinho.push({nome: nome, preco: preco, imagem: imagem, quantidade: 1});
+    } localStorage.setItem("carrinho",JSON.stringify(carrinho));
+        alert("Produto adicionado ao carrinho! ^^");
+
+    });
+}
