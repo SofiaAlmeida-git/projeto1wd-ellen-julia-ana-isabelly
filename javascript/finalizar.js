@@ -33,6 +33,13 @@ function mostrarProdutos() { // Função para mostrar os produtos e calcular os 
         let item = document.createElement("div"); // Cria o espaço para mostrar o produto
         item.classList.add("produto");
 
+        let imagem = document.createElement("img");
+        imagem.src = produto.imagem;
+        imagem.alt = produto.nome;
+        imagem.widht = 100;
+
+        item.appendChild(imagem)
+
         let nome = document.createElement("h3");
         nome.textContent = produto.nome;
 
