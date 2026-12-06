@@ -1,47 +1,38 @@
-let produtos = JSON.parse(localStorage.getItem("carrinho")) || []; // Recupera os produtos do carrinho
+let produtos = JSON.parse(localStorage.getItem("carrinho")) || []; // Recupera os produtos que estão salvos no carrinho
 
-
-// Seleciona os elementos do HTML
-const listaProdutos = document.getElementById("lista-produtos");
-
+const listaProdutos = document.getElementById("lista-produtos"); // Seleciona os elementos do HTM
 const subtotalElemento = document.getElementById("subtotal");
-
 const entregaElemento = document.getElementById("valor-entrega");
-
 const totalElemento = document.getElementById("total");
 
 const formulario = document.getElementById("form-finalizar");
-
 const mensagem = document.getElementById("mensagem-final");
-
 
 let valorEntrega = 15; // Valor inicial da entrega
 
-function formatarMoeda(valor) {      // Função para mostrar os valores em reais
+function formatarMoeda(valor) { // Função para formatar os valores em reais
     return valor.toLocaleString("pt-BR", {
         style: "currency",
         currency: "BRL"
     });
 }
 
-function mostrarProdutos() { // Função para mostrar os produtos
-    listaProdutos.innerHTML = ""; // Limpa a lista antes de mostrar
-    let subtotal = 0; // Começa o subtotal em zero
+function mostrarProdutos() { // Função para mostrar os produtos e calcular os valores
+    listaProdutos.innerHTML = "";
+    let subtotal = 0;
 
-    for (let i = 0; i < produtos.length; i++) { // Percorre todos os produtos
+    for (let i = 0; i < produtos.length; i++) { // Percorre os produtos do carrinho
         let produto = produtos[i];
 
-        let quantidade = Number(produto.quantidade) || 1; // Recupera quantidade e preço
-        let preco = Number(produto.preco);
+        let quantidade = Number(produto.quantidade) || 1;
+        let preco = Number(produto.preco) || 0;
 
-        let totalProduto = preco * quantidade; // Calcula o valor do produto
+        let totalProduto = preco * quantidade;
+        subtotal = subtotal + totalProduto;
 
-        subtotal = subtotal + totalProduto; // Soma ao subtotal
-
-        let item = document.createElement("div"); // Cria um elemento para o produto
+        let item = document.createElement("div"); // Cria o espaço para mostrar o produto
         item.classList.add("produto");
 
-        // Mostra as informações
         let nome = document.createElement("h3");
         nome.textContent = produto.nome;
 
@@ -57,13 +48,11 @@ function mostrarProdutos() { // Função para mostrar os produtos
 
         listaProdutos.appendChild(item);
     }
+
     let total = subtotal + valorEntrega; // Calcula o total
 
-    // Atualiza os valores na página
-    subtotalElemento.textContent = formatarMoeda(subtotal);
-
+    subtotalElemento.textContent = formatarMoeda(subtotal); // Mostra os valores na página
     entregaElemento.textContent = formatarMoeda(valorEntrega);
-
     totalElemento.textContent = formatarMoeda(total);
 }
 
@@ -71,6 +60,7 @@ const opcoesEntrega = document.querySelectorAll('input[name="entrega"]'); // Ver
 
 for (let i = 0; i < opcoesEntrega.length; i++) {
     opcoesEntrega[i].addEventListener("change", function() {
+
         if (this.value === "retirada") {
             valorEntrega = 0;
         } else {
@@ -80,17 +70,16 @@ for (let i = 0; i < opcoesEntrega.length; i++) {
     });
 }
 
+mostrarProdutos(); // Executa os cálculos ao abrir a página
 
-// Executa o cálculo ao abrir a página
-mostrarProdutos();
-
-formulario.addEventListener("submit", function(event) {
+formulario.addEventListener("submit", function(event) { // Verifica quando o cliente finaliza o pedido
     event.preventDefault();
+
+    // Verifica se existem produtos
     if (produtos.length === 0) {
         alert("Seu carrinho está vazio!");
         return;
     }
-    mensagem.hidden = false; // Mostra a confirmação
-});
+    mensagem.hidden = false; // Mostra a mensagem de confirmação
 
-localStorage.setItem("carrinho", JSON.stringify(produtos));
+});
