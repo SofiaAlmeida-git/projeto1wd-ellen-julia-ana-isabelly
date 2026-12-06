@@ -246,3 +246,155 @@ a {
     border: none;
     cursor: pointer;
 }
+
+/* TABLETS*/
+@media (max-width: 1024px) {
+
+    header {
+        padding: 15px 25px;
+        gap: 15px;
+    }
+
+    .menu {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .rodape-container {
+        gap: 25px;
+    }
+
+}
+
+/* CELULARES*/
+@media (max-width: 768px) {
+
+    header {
+        min-height: auto;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 20px 15px;
+        gap: 18px;
+    }
+
+    header nav {
+        width: 100%;
+    }
+
+    .menu {
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 12px 18px;
+    }
+
+    .icones {
+        width: 100%;
+    }
+
+    .icones ul {
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .icones img {
+        width: 25px;
+        height: 25px;
+    }
+
+    .caixa-busca {
+        justify-content: center;
+        max-width: 100%;
+    }
+
+    .input-busca {
+        max-width: 100%;
+        width: 180px;
+    }
+
+    .rodape-florentia {
+        padding: 35px 15px;
+        margin-top: 35px;
+    }
+
+    .rodape-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .rodape-marca {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .rodape-newsletter {
+        align-items: center;
+        width: 100%;
+    }
+
+    .newsletter-form {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .newsletter-form input {
+        width: 100%;
+        max-width: 300px;
+        min-width: 0;
+    }
+
+}
+
+/*CELULAR PEQUENO*/
+@media (max-width: 480px) {
+
+    header {
+        padding: 15px 10px;
+        gap: 15px;
+    }
+
+    .menu {
+        gap: 10px 14px;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+
+    .icones img {
+        width: 23px;
+        height: 23px;
+    }
+
+    .rodape-florentia {
+        padding: 30px 12px;
+    }
+
+    .logo-texto {
+        font-size: 21px;
+        letter-spacing: 3px;
+    }
+
+    .redes-sociais {
+        gap: 15px;
+    }
+
+    .newsletter-form {
+        gap: 8px;
+    }
+
+    .newsletter-form input {
+        font-size: 13px;
+    }
+
+}
+
+/*CASO A IMG DE PROBLEMA*/
+img {
+    max-width: 100%;
+}
