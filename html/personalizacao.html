@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Buquês e flores artesanais feitos à mão com hastes de chenile. Tulipas, peônias, girassóis, rosas eternas e muito mais.">
     <link rel="stylesheet" href="../css/style.css">
-    <link rel="stylesheet" href="../css/especificos.css">
     <link rel="stylesheet" href="../css/css_pp.css">
     <link rel="stylesheet" href="../css/responsividade.css">
     <title>Florentia Flowers - Personalize seu buquê</title>
@@ -61,19 +60,43 @@
             <h2>Escolha as cores:</h2>
             <p>Escolha as cores que combinam com seu estilo:</p>
 
-            <button></button>
-            <button></button>
-            <button></button>
-            <button></button>
-            <button></button>
+            <label>
+                <input type="radio" name="cor" value="rosa">
+                <span class="rosa"></span>
+                Rosa
+            </label>
+
+            <label>
+                <input type="radio" name="cor" value="vermelho">
+                <span class="vermelho"></span>
+                Vermelho
+            </label>
+
+            <label>
+                <input type="radio" name="cor" value="amarelo">
+                <span class="amarelo"></span>
+                Amarelo
+            </label>
+
+            <label>
+                <input type="radio" name="cor" value="branco">
+                <span class="branco"></span>
+                Branco
+            </label>
+
+            <label>
+                <input type="radio" name="cor" value="roxo">
+                <span class="roxo"></span>
+                Roxo
+            </label>
         </div>
 
         <div class="quantidade">
             <h3>Quantidade</h3>
 
-            <button>-</button>
-            <input type="number" value="1">
-            <button>+</button>
+            <button type="button" id="btn-menos">-</button>
+            <input type="number" id="input-quantidade" value="1" min="1">
+            <button type="button" id="btn-mais">+</button>
         </div>
 
     </section>
@@ -132,6 +155,7 @@
             </div>
         </div>
     </footer>
+    <script src="../javascript/mais-menos.js"></script>
     <script src="../javascript/news.js"></script>
 </body>
 </html>
